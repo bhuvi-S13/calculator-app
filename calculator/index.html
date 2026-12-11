@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="calculator">
+        <input id="display" readonly>
+        <div id="one">
+            <button onclick="appendtodis('+')" class="clrd">+</button>
+            <button onclick="appendtodis('7')">7</button>
+            <button onclick="appendtodis('8')">8</button>
+            <button onclick="appendtodis('9')">9</button>
+            <button onclick="appendtodis('-')" class="clrd">-</button>
+            <button onclick="appendtodis('4')">4</button>
+            <button onclick="appendtodis('5')">5</button>
+            <button onclick="appendtodis('6')">6</button>
+            <button onclick="appendtodis('*')" class="clrd">*</button>
+            <button onclick="appendtodis('1')">1</button>
+            <button onclick="appendtodis('2')">2</button>
+            <button onclick="appendtodis('3')">3</button>
+            <button onclick="appendtodis('/')" class="clrd">/</button>
+            <button onclick="appendtodis('0')">0</button>
+            <button onclick="appendtodis('.')">.</button>
+            <button onclick="cals()">=</button>
+            <button onclick="cleardis()" class="clrd">C</button>
+        </div>
+
+    </div>
+    
+</body>
+</html>
